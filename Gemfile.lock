@@ -175,6 +175,7 @@ GEM
     reline (0.6.3)
       io-console (~> 0.5)
     securerandom (0.4.1)
+    sqlite3 (1.7.3-x86_64-darwin)
     stringio (3.1.8)
     thor (1.4.0)
     timeout (0.4.4)
@@ -196,6 +197,7 @@ DEPENDENCIES
   pg (~> 1.1)
   puma (~> 5.0)
   rails (~> 7.0.8, >= 7.0.8.1)
+  sqlite3 (~> 1.4)
   tzinfo-data
 
 RUBY VERSION
